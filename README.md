@@ -36,6 +36,8 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="1916" height="1007" alt="EDM Exp5 2 3D" src="https://github.com/user-attachments/assets/019275e7-a7fa-4e90-a890-3e3d168a9a2e" />
+<img width="1007" height="713" alt="Exp5 2" src="https://github.com/user-attachments/assets/98928993-caa3-486c-9d62-d97b5189b521" />
 
 
 ## RESULT:
